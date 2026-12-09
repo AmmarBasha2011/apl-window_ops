@@ -1,20 +1,20 @@
 {
-  "name": "window_ops",
-  "package": "window_ops",
-  "version": "1.0.0",
-  "title": "مكتبة window_ops — مكتبة window_ops للغة APL للغة APL",
-  "description": "مكتبة window_ops للغة APL. كلمات عربية للغة APL تلف حزمة window_ops.",
-  "entry": "window_ops_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "window_ops"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "window_ops"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-window_ops"
+ "name": "window_ops",
+ "package": "window_ops",
+ "version": "1.0.0",
+ "title": "مكتبة window_ops للغة APL",
+ "description": "مكتبة window_ops للغة APL. كلمات عربية للغة APL تلف حزمة window_ops.",
+ "entry": "window_ops_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "window_ops"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "window_ops"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-window_ops"
 }

@@ -3,7 +3,7 @@
  "package": "window_ops",
  "version": "1.0.0",
  "title": "مكتبة window_ops للغة APL",
- "description": "مكتبة window_ops للغة APL. كلمات عربية للغة APL تلف حزمة window_ops.",
+ "description": "عمليات النوافذ المنزلقة والمتوسّعة بأسماء عربية: المتوسطات والتحديث.",
  "entry": "window_ops_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

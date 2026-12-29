@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة window_ops للغة APL
 
 مكتبة window_ops للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `window_ops`.
